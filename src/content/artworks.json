@@ -1,0 +1,294 @@
+[
+  {
+    "slug": "hollow-ridge",
+    "title": "Hollow Ridge",
+    "year": 2025,
+    "category": "pencil",
+    "collection": "graphite",
+    "medium": "Graphite on mounted bristol",
+    "dimensions": "22 × 30 in (56 × 76 cm)",
+    "description": "A ridge line drawn from a single afternoon of notes and no photographs. The whole surface is built from overlapping graphite passes — soft 6B for the shadow basins, a hard 2H for the last light on the crest. There is no eraser work; the light is what was left alone.",
+    "images": [
+      { "url": "/images/placeholder/hollow-ridge-1.svg", "alt": "Graphite drawing of a ridge line in layered tonal shading" },
+      { "url": "/images/placeholder/hollow-ridge-2.svg", "alt": "Detail of graphite hatching at the crest of the ridge" }
+    ],
+    "aspect": "4 / 5",
+    "priceCents": 140000,
+    "status": "available",
+    "unique": true,
+    "featured": true,
+    "order": 10,
+    "shipping": "Ships flat, archivally sleeved, in a rigid mailer. Insured; US and Canada.",
+    "tags": ["graphite", "landscape", "drawing"]
+  },
+  {
+    "slug": "three-sittings",
+    "title": "Three Sittings",
+    "year": 2024,
+    "category": "pencil",
+    "collection": "graphite",
+    "medium": "Graphite and white chalk on toned paper",
+    "dimensions": "18 × 24 in (46 × 61 cm)",
+    "description": "Portrait study made across three sessions with the same sitter, each one hour. The toned ground does half the work: the chalk lifts the light and the paper's own mid-tone carries everything I would otherwise have to invent.",
+    "images": [
+      { "url": "/images/placeholder/three-sittings-1.svg", "alt": "Tonal portrait study in graphite and white chalk" }
+    ],
+    "aspect": "4 / 5",
+    "priceCents": null,
+    "status": "sold",
+    "unique": true,
+    "featured": true,
+    "order": 20,
+    "tags": ["graphite", "portrait", "figure"]
+  },
+  {
+    "slug": "study-for-a-cold-window",
+    "title": "Study for a Cold Window",
+    "year": 2023,
+    "category": "pencil",
+    "collection": "graphite",
+    "medium": "Graphite on paper",
+    "dimensions": "12 × 16 in (30 × 41 cm)",
+    "description": "One of a run of small interior studies about light entering a room from the wrong side. This one is mostly negative space, which is the point.",
+    "images": [
+      { "url": "/images/placeholder/study-for-a-cold-window-1.svg", "alt": "Small graphite interior study in cool greys" }
+    ],
+    "aspect": "4 / 3",
+    "priceCents": 62000,
+    "status": "available",
+    "unique": true,
+    "featured": false,
+    "order": 30,
+    "tags": ["graphite", "interior"]
+  },
+  {
+    "slug": "cellar-vessel-no-4",
+    "title": "Cellar Vessel No. 4",
+    "year": 2025,
+    "category": "ceramic",
+    "collection": "clay",
+    "medium": "Wheel-thrown stoneware, ash glaze, reduction fired to cone 10",
+    "dimensions": "14 × 9 × 9 in (36 × 23 × 23 cm)",
+    "description": "Thrown in two sections and joined at the shoulder so the belly could be wider than my hands would allow in one pull. The ash glaze breaks over the throwing rings and pools dark at the foot; the interior is left unglazed so it can hold dry stems.",
+    "images": [
+      { "url": "/images/placeholder/cellar-vessel-no-4-1.svg", "alt": "Tall stoneware vessel with ash glaze pooling at the base" },
+      { "url": "/images/placeholder/cellar-vessel-no-4-2.svg", "alt": "Detail of ash glaze breaking over throwing rings" }
+    ],
+    "aspect": "4 / 5",
+    "priceCents": 68000,
+    "status": "available",
+    "unique": true,
+    "featured": true,
+    "order": 40,
+    "shipping": "Double-boxed with custom foam; freight quote for orders outside the US.",
+    "tags": ["ceramic", "stoneware", "vessel"]
+  },
+  {
+    "slug": "ribbon-cup-set",
+    "title": "Ribbon Cup Set",
+    "year": 2024,
+    "category": "ceramic",
+    "collection": "clay",
+    "medium": "Stoneware, poured celadon over slip-trailed ribs",
+    "dimensions": "3.5 × 3.5 in each (9 × 9 cm), set of four",
+    "description": "A set of four for daily use — thin enough at the rim to drink from comfortably, heavy enough at the foot to stay put. Slip-trailed ribs sit under a celadon that goes from mint to deep green wherever the glaze thickens.",
+    "images": [
+      { "url": "/images/placeholder/ribbon-cup-set-1.svg", "alt": "Set of four celadon-glazed stoneware cups with ribbed walls" }
+    ],
+    "aspect": "3 / 2",
+    "priceCents": 26000,
+    "status": "available",
+    "edition": "Set of four · made to order, 3–4 weeks",
+    "unique": false,
+    "featured": false,
+    "order": 50,
+    "tags": ["ceramic", "functional", "tableware"]
+  },
+  {
+    "slug": "ledge-i-mahogany-glass",
+    "title": "Ledge I — Mahogany & Colored Glass",
+    "year": 2025,
+    "category": "wood-glass",
+    "collection": "light-shelves",
+    "medium": "Solid mahogany, hand-cut colored glass laminations, oil and wax finish",
+    "dimensions": "16 × 48 × 9 in (41 × 122 × 23 cm)",
+    "description": "Three shelves floating in a mahogany frame, each laminated with stacked sheets of colored glass so the layers read as light rather than decoration. The glass is set slightly proud of the wood and polished on the exposed edge; at eye level the shelves cast a colored line down the wall.",
+    "images": [
+      { "url": "/images/placeholder/ledge-i-mahogany-glass-1.svg", "alt": "Mahogany wall shelf with shelves of stacked colored glass layers" },
+      { "url": "/images/placeholder/ledge-i-mahogany-glass-2.svg", "alt": "Detail of glass lamination meeting the mahogany edge" }
+    ],
+    "aspect": "4 / 3",
+    "priceCents": 320000,
+    "status": "available",
+    "unique": true,
+    "featured": true,
+    "order": 60,
+    "shipping": "White-glove crating. Delivery in Montana and the Pacific Northwest included; freight quoted elsewhere.",
+    "tags": ["furniture", "mahogany", "glass", "shelf"]
+  },
+  {
+    "slug": "ledge-ii-single-sheet",
+    "title": "Ledge II — Single Sheet",
+    "year": 2024,
+    "category": "wood-glass",
+    "collection": "light-shelves",
+    "medium": "Mahogany, single tinted glass panel, brass pin joinery",
+    "dimensions": "10 × 32 × 7 in (25 × 81 × 18 cm)",
+    "description": "The smallest of the Ledge series: one shelf, one sheet of smoke-tinted glass, hidden brass pins. Built for a hallway where the wall gets about an hour of direct sun.",
+    "images": [
+      { "url": "/images/placeholder/ledge-ii-single-sheet-1.svg", "alt": "Small mahogany shelf with a single tinted glass panel" }
+    ],
+    "aspect": "3 / 2",
+    "priceCents": 74000,
+    "status": "available",
+    "unique": true,
+    "featured": false,
+    "order": 70,
+    "tags": ["furniture", "mahogany", "glass", "shelf"]
+  },
+  {
+    "slug": "console-for-a-small-wall",
+    "title": "Console for a Small Wall",
+    "year": 2024,
+    "category": "furniture",
+    "collection": "light-shelves",
+    "medium": "Mahogany, ebony splines, lacquer",
+    "dimensions": "28 × 54 × 14 in (71 × 137 × 36 cm)",
+    "description": "A commission for a narrow entry. The top is a single board, resawn so the grain runs continuously around the front edge; the visible joinery is ebony-splined miters at the corners. No hardware, no drawer pulls — the whole thing is one gesture.",
+    "images": [
+      { "url": "/images/placeholder/console-for-a-small-wall-1.svg", "alt": "Long mahogany console table with continuous grain around the front edge" }
+    ],
+    "aspect": "16 / 9",
+    "priceCents": null,
+    "status": "nfs",
+    "unique": true,
+    "featured": false,
+    "order": 80,
+    "tags": ["furniture", "commission", "mahogany"]
+  },
+  {
+    "slug": "shelf-study-glass-lamination",
+    "title": "Shelf Study — Glass Lamination",
+    "year": 2025,
+    "category": "wood-glass",
+    "collection": "light-shelves",
+    "medium": "Mahogany offcuts, assorted colored glass, cold-bent laminate",
+    "dimensions": "4 × 18 × 5 in (10 × 46 × 13 cm)",
+    "description": "A maquette from the pile of offcuts: nine layers of colored glass laid into a mahogany trough to test how much color a single shelf can hold before it stops being a shelf. Sold as a wall-hung study, or used as the starting point for a full Ledge commission.",
+    "images": [
+      { "url": "/images/placeholder/shelf-study-glass-lamination-1.svg", "alt": "Small mahogany trough holding nine layers of colored glass" }
+    ],
+    "aspect": "1 / 1",
+    "priceCents": 32000,
+    "status": "available",
+    "unique": true,
+    "featured": false,
+    "order": 90,
+    "tags": ["furniture", "study", "glass"]
+  },
+  {
+    "slug": "threshold-01",
+    "title": "Threshold 01",
+    "year": 2022,
+    "category": "nft",
+    "collection": "on-chain",
+    "medium": "Single-channel digital work, 1/1 token on Ethereum",
+    "dimensions": "4000 × 5000 px",
+    "description": "The first of the Threshold series, and the first piece of mine to leave the studio as a token. A doorway rendered as accumulating interference — the light at the threshold is rebuilt from noise until it resolves, then held. Collected in 2022.",
+    "images": [
+      { "url": "/images/placeholder/threshold-01-1.svg", "alt": "Digital work: a doorway dissolving into layered interference patterns" }
+    ],
+    "aspect": "4 / 5",
+    "priceCents": null,
+    "status": "sold",
+    "unique": true,
+    "featured": true,
+    "order": 100,
+    "nft": {
+      "chain": "ethereum",
+      "openseaUrl": "https://opensea.io/",
+      "mintedYear": 2022,
+      "edition": "1/1"
+    },
+    "tags": ["nft", "digital", "1/1"]
+  },
+  {
+    "slug": "threshold-02",
+    "title": "Threshold 02",
+    "year": 2025,
+    "category": "nft",
+    "collection": "on-chain",
+    "medium": "Single-channel digital work, edition of 12 on Base",
+    "dimensions": "4000 × 5000 px",
+    "description": "The same doorway, three years of drawing later. Minted as a token edition so the work can travel without a crate; the physical study stays in the studio. Can be purchased here or on-chain.",
+    "images": [
+      { "url": "/images/placeholder/threshold-02-1.svg", "alt": "Digital work: doorway rebuilt from interference, warmer palette" }
+    ],
+    "aspect": "4 / 5",
+    "priceCents": 18000,
+    "status": "available",
+    "unique": false,
+    "featured": false,
+    "order": 110,
+    "edition": "Edition of 12",
+    "nft": {
+      "chain": "base",
+      "openseaUrl": "https://opensea.io/",
+      "mintedYear": 2025,
+      "edition": "12"
+    },
+    "tags": ["nft", "digital", "edition"]
+  },
+  {
+    "slug": "slow-room",
+    "title": "Slow Room",
+    "year": 2024,
+    "category": "video",
+    "collection": "time-based",
+    "medium": "Single-channel video, color, silent",
+    "dimensions": "6:12 loop · 3840 × 2160",
+    "description": "A fixed camera in a room with one window, cut down from eleven hours to six minutes by removing nothing — every frame that survives is in real time, and the gaps are the light. Shown as a single-channel projection or on a wall-mounted screen.",
+    "images": [
+      { "url": "/images/placeholder/slow-room-1.svg", "alt": "Video still: an empty room with light crossing a wall" }
+    ],
+    "aspect": "16 / 9",
+    "priceCents": null,
+    "status": "nfs",
+    "unique": false,
+    "featured": true,
+    "order": 120,
+    "video": {
+      "provider": "vimeo",
+      "id": "",
+      "poster": "/images/placeholder/slow-room-1.svg",
+      "duration": "6:12"
+    },
+    "tags": ["video", "time-based", "installation"]
+  },
+  {
+    "slug": "wheel-notes",
+    "title": "Wheel Notes",
+    "year": 2025,
+    "category": "video",
+    "collection": "time-based",
+    "medium": "Single-channel video, color, ambient sound",
+    "dimensions": "3:40 · 1920 × 1080",
+    "description": "Process documentation, shot close: clay centering, opening, pulling. Made for the studio page rather than for a wall, then kept because it turned into something.",
+    "images": [
+      { "url": "/images/placeholder/wheel-notes-1.svg", "alt": "Video still: hands centering clay on a potter's wheel" }
+    ],
+    "aspect": "16 / 9",
+    "priceCents": null,
+    "status": "nfs",
+    "unique": false,
+    "featured": false,
+    "order": 130,
+    "video": {
+      "provider": "youtube",
+      "id": "",
+      "poster": "/images/placeholder/wheel-notes-1.svg",
+      "duration": "3:40"
+    },
+    "tags": ["video", "process"]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "graphite",
+    "title": "Graphite",
+    "lede": "Drawing as a slow accumulation of light.",
+    "body": "Everything here starts as a value study and stays one. I work in long passes with a small range of pencils, building tone until the paper's tooth runs out, and I do not use an eraser to make light — I leave it. The drawings are for rooms with one good wall.",
+    "categories": ["pencil"],
+    "order": 10
+  },
+  {
+    "slug": "clay",
+    "title": "Clay",
+    "lede": "Functional work that has to survive being used.",
+    "body": "Wheel-thrown and hand-built stoneware, reduction fired to cone 10. I make vessels that are meant to be handled: thin rims, weighted feet, glazes picked for how they behave under a lamp at night. Sets and commissions are made in small batches.",
+    "categories": ["ceramic"],
+    "order": 20
+  },
+  {
+    "slug": "light-shelves",
+    "title": "Shelves & Light",
+    "lede": "Mahogany built by hand, laminated with colored glass.",
+    "body": "The Ledge series is shelving designed around the color of the material rather than the object on it. Mahogany is milled, joined, and finished in the studio; colored glass is cut and laminated into layers that sit slightly proud of the wood so the edge catches light. Every piece is sized to a wall — commissions start from a photograph and a measurement.",
+    "categories": ["wood-glass", "furniture"],
+    "order": 30
+  },
+  {
+    "slug": "on-chain",
+    "title": "On-Chain",
+    "lede": "Work that also exists as a token, with provenance you can verify.",
+    "body": "I minted my first piece in 2022 and it sold the same year. Since then the on-chain work has been a way to let digital pieces travel without a crate, and to give physical pieces a provenance record that outlives a paper certificate. Collectors are welcome to pay in crypto, but everything here can also be bought the ordinary way.",
+    "categories": ["nft"],
+    "order": 40
+  },
+  {
+    "slug": "time-based",
+    "title": "Time-Based",
+    "lede": "Single-channel video and process documentation.",
+    "body": "Work shot on a fixed camera, mostly in the studio. Some of it is meant for a wall and some of it is a record of how a shelf or a vessel got made. Available as single-channel files for screening, and as process documentation for commissions.",
+    "categories": ["video"],
+    "order": 50
+  }
+]

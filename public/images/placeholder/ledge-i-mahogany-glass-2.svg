@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Placeholder image for Ledge I — Mahogany  Colored Glass">
+  <title>Ledge I — Mahogany  Colored Glass — placeholder</title>
+  <rect width="1200" height="900" fill="#eae3d6"/>
+  <rect width="1200" height="900" fill="#46190f" opacity="0.14"/>
+  
+    <rect x="201" y="216" width="799" height="42" fill="#6b2b1e"/>
+    <rect x="201" y="239" width="799" height="19" fill="#a8762c" opacity="0.68"/>
+    <rect x="222" y="366" width="757" height="34" fill="#6b2b1e"/>
+    <rect x="222" y="385" width="757" height="15" fill="#a8762c" opacity="0.75"/>
+    <rect x="231" y="516" width="738" height="41" fill="#6b2b1e"/>
+    <rect x="231" y="538" width="738" height="18" fill="#a8762c" opacity="0.78"/>
+  <rect x="240" y="144" width="720" height="558" fill="none" stroke="#d8d1c2" stroke-width="3"/>
+  <rect x="0.5" y="0.5" width="1199" height="899" fill="none" stroke="#d8d1c2" stroke-width="1" opacity="0.6"/>
+</svg>

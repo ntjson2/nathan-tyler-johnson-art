@@ -1,0 +1,37 @@
+{
+  "name": "nathan-tyler-johnson-art",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Portfolio and shop for Nathan Tyler Johnson — graphite, ceramic, mahogany & glass, on-chain, and video work.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "placeholders": "node scripts/generate-placeholders.mjs",
+    "seed": "node scripts/seed-firestore.mjs"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^9.4.0",
+    "firebase": "13.2.0",
+    "firebase-admin": "14.5.0",
+    "next": "16.4.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "stripe": "23.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Placeholder image for Ribbon Cup Set">
+  <title>Ribbon Cup Set — placeholder</title>
+  <rect width="1200" height="800" fill="#eae3d6"/>
+  <rect x="0" y="592" width="1200" height="208" fill="#f5f2ec" opacity="0.85"/>
+  <path d="M 299.316 191.216 C 194.07659999999993 376, 269.2475999999999 616, 600 688 C 930.7524000000001 616, 1005.9234000000001 376, 900.684 191.216 Z" fill="#17140f" opacity="0.86"/>
+  <path d="M 299.316 191.216 C 194.07659999999993 376, 269.2475999999999 616, 600 688 C 930.7524000000001 616, 1005.9234000000001 376, 900.684 191.216 Z" fill="#6b2b1e" opacity="0.28"/>
+  <ellipse cx="600" cy="191.216" rx="301" ry="66" fill="#eae3d6"/>
+  <ellipse cx="600" cy="191.216" rx="301" ry="66" fill="none" stroke="#423c33" stroke-width="6" opacity="0.5"/>
+  <ellipse cx="495" cy="400" rx="54" ry="150" fill="#f5f2ec" opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="1199" height="799" fill="none" stroke="#d8d1c2" stroke-width="1" opacity="0.6"/>
+</svg>

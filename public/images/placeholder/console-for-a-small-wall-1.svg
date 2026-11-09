@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Placeholder image for Console for a Small Wall">
+  <title>Console for a Small Wall — placeholder</title>
+  <rect width="1200" height="675" fill="#eae3d6"/>
+  <rect width="1200" height="675" fill="#46190f" opacity="0.14"/>
+  
+    <rect x="208" y="162" width="785" height="37" fill="#6b2b1e"/>
+    <rect x="208" y="182" width="785" height="17" fill="#a8762c" opacity="0.72"/>
+    <rect x="166" y="246" width="868" height="27" fill="#6b2b1e"/>
+    <rect x="166" y="261" width="868" height="12" fill="#a8762c" opacity="0.71"/>
+    <rect x="181" y="331" width="838" height="28" fill="#6b2b1e"/>
+    <rect x="181" y="346" width="838" height="13" fill="#a8762c" opacity="0.59"/>
+    <rect x="159" y="415" width="882" height="29" fill="#6b2b1e"/>
+    <rect x="159" y="431" width="882" height="13" fill="#a8762c" opacity="0.84"/>
+  <rect x="240" y="108" width="720" height="419" fill="none" stroke="#d8d1c2" stroke-width="3"/>
+  <rect x="0.5" y="0.5" width="1199" height="674" fill="none" stroke="#d8d1c2" stroke-width="1" opacity="0.6"/>
+</svg>

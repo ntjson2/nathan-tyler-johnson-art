@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" role="img" aria-label="Placeholder image for Hollow Ridge">
+  <title>Hollow Ridge — placeholder</title>
+  <rect width="1200" height="1500" fill="#f5f2ec"/>
+  <rect x="45" y="155" width="1160" height="26" fill="#423c33" opacity="0.145"/><rect x="45" y="276" width="1038" height="14" fill="#423c33" opacity="0.074"/><rect x="4" y="397" width="1023" height="20" fill="#423c33" opacity="0.153"/><rect x="23" y="560" width="1153" height="18" fill="#423c33" opacity="0.050"/><rect x="55" y="675" width="998" height="15" fill="#423c33" opacity="0.110"/><rect x="0" y="814" width="1104" height="26" fill="#423c33" opacity="0.124"/><rect x="10" y="969" width="1147" height="10" fill="#423c33" opacity="0.058"/><rect x="46" y="1098" width="1061" height="24" fill="#423c33" opacity="0.129"/><rect x="48" y="1241" width="1135" height="8" fill="#423c33" opacity="0.196"/><rect x="56" y="1365" width="1010" height="13" fill="#423c33" opacity="0.069"/>
+  <ellipse cx="715" cy="698" rx="288" ry="390" fill="#6f6a61" opacity="0.16"/>
+  <ellipse cx="715" cy="698" rx="180" ry="255" fill="#f5f2ec" opacity="0.7"/>
+  <rect x="0.5" y="0.5" width="1199" height="1499" fill="none" stroke="#d8d1c2" stroke-width="1" opacity="0.6"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Placeholder image for Shelf Study — Glass Lamination">
+  <title>Shelf Study — Glass Lamination — placeholder</title>
+  <rect width="1200" height="1200" fill="#eae3d6"/>
+  <rect width="1200" height="1200" fill="#46190f" opacity="0.14"/>
+  
+    <rect x="231" y="288" width="739" height="36" fill="#6b2b1e"/>
+    <rect x="231" y="308" width="739" height="16" fill="#a8762c" opacity="0.77"/>
+    <rect x="172" y="588" width="857" height="36" fill="#6b2b1e"/>
+    <rect x="172" y="608" width="857" height="16" fill="#a8762c" opacity="0.75"/>
+  <rect x="240" y="192" width="720" height="744" fill="none" stroke="#d8d1c2" stroke-width="3"/>
+  <rect x="0.5" y="0.5" width="1199" height="1199" fill="none" stroke="#d8d1c2" stroke-width="1" opacity="0.6"/>
+</svg>

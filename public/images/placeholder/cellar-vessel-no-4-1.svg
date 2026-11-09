@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" role="img" aria-label="Placeholder image for Cellar Vessel No. 4">
+  <title>Cellar Vessel No. 4 — placeholder</title>
+  <rect width="1200" height="1500" fill="#eae3d6"/>
+  <rect x="0" y="1110" width="1200" height="390" fill="#f5f2ec" opacity="0.85"/>
+  <path d="M 284.256 363.093 C 173.7455999999999 810, 252.68159999999995 1050, 600 1290 C 947.3184000000001 1050, 1026.2544 810, 915.744 363.093 Z" fill="#17140f" opacity="0.86"/>
+  <path d="M 284.256 363.093 C 173.7455999999999 810, 252.68159999999995 1050, 600 1290 C 947.3184000000001 1050, 1026.2544 810, 915.744 363.093 Z" fill="#6b2b1e" opacity="0.28"/>
+  <ellipse cx="600" cy="363.093" rx="316" ry="69" fill="#eae3d6"/>
+  <ellipse cx="600" cy="363.093" rx="316" ry="69" fill="none" stroke="#423c33" stroke-width="6" opacity="0.5"/>
+  <ellipse cx="489" cy="750" rx="57" ry="158" fill="#f5f2ec" opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="1199" height="1499" fill="none" stroke="#d8d1c2" stroke-width="1" opacity="0.6"/>
+</svg>
