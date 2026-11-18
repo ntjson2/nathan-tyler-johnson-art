@@ -266,6 +266,58 @@ to use, before you order stock. Approve the proof against the original under
 daylight, then order the run. Ordering a run blind is how people end up with 10
 prints that are all slightly green.
 
+### Custom sizes — and the "make it vector" question
+
+**24 × 26 is not a paper size, and 300 ppi is 7,200 × 7,800 pixels.** Both facts
+matter before you order, and neither requires a vector file.
+
+Labs print a raster image — TIFF or JPEG, sRGB or Adobe RGB, sized so that the
+file has 300 pixels for every inch of the finished print. A "vector" (SVG, EPS, AI)
+is what you use for a logo that must stay crisp at any size. Run an auto-tracer
+over a graphite drawing and it does not become infinitely sharp — it becomes flat
+regions of tone with visible steps, because a tracer approximates shading with a
+finite number of shapes. You would spend an afternoon to make the print *worse*.
+The only artwork that genuinely belongs in vectors is art that was drawn that way
+(illustrator line work, screen-print separations). For drawings: scan big, keep it
+raster, send 300 ppi.
+
+So for 24 × 26 inches you need **7,200 × 7,800 px**. A 1,200 dpi scan of the
+12 × 16 gives 14,400 × 19,200 — plenty. Nothing to trace, nothing to upscale.
+
+Three ways to get that size, cheapest first:
+
+| Route | How | Cost at ~24 × 26 | Notes |
+| --- | --- | --- | --- |
+| Print the next standard sheet and trim | 24 × 30 (or 24 × 36) on rag, then cut 2 in off the height | **$83–110** | Same paper, no custom fee; keep a straightedge and a fresh blade, or ask the lab to trim |
+| Order a custom size | Bay Photo: "any size between 4 × 4 and 43 × 120" — enter 24 × 26 in the size fields | **≈ $95–125** | The genuinely simple option, no trimming |
+| Print to a mat window instead | Decide the frame and mat first, print only the visible image | $40–80 | What 90% of framed prints actually are |
+
+Who to order from, for this specific job (verified November 2026 — prices move):
+
+| Service | Custom sizes? | 100% cotton rag (Hahnemühle Photo Rag 308, print only) | Fulfillment |
+| --- | --- | --- | --- |
+| **Bay Photo** | Yes — online, 4 × 4 to 43 × 120 in | 20 × 30 **$95.60**, 24 × 30 **$109**, 24 × 36 **$132** | Ship flat or rolled; ICC profiles for download |
+| **WHCC** | Yes — standard 4 × 5 to 40 × 60, custom trimmed to spec by quote | Quote-based; typically similar to Bay | Free 2-day shipping, drop-ship to your buyer |
+| **Finerworks** | Yes — custom, priced by area | 20 × 30 **$99**; also Moab, Canson, Epson rag | API + Etsy/Shopify/WooCommerce drop-ship — the one to wire into the site later |
+| **Mpix** | Standard sizes only | cheaper paper menu | Fast, cheap proofs |
+| **Prodigi** (POD) | Fixed sizes only — no 24 × 26 | Photo Rag and German Etching in set sizes | Use for A-sizes and 8 × 10–24 × 36, not for one-offs |
+
+Two things the price list teaches, both worth knowing before you pick paper:
+**the paper you name can nearly double the cost** — at 24 × 30, Moab Entrada Bright
+Rag is $83 where Photo Rag 308 is $109 — and **cost is roughly area-driven**, about
+$0.12–$0.15 per square inch on rag at this size. At $380–450 retail (see §7), even
+the expensive paper is a 70% margin. Do not let a $20 paper difference change the
+product; let it decide which tier you put the print in.
+
+**On the size itself, be sceptical of 24 × 26.** It is 12:13 — nearly square. Your
+drawings are 3:4 (0.750) or 11:15 (0.733), so on a 24 × 26 sheet a 3:4 image can
+only be **19.5 × 26**, losing four and a half inches of width to margins; fill the
+sheet instead and you crop six inches off the drawing. 24 × 26 also has no
+off-the-shelf frame, which pushes a buyer into $150–300 of custom framing and makes
+the print feel expensive for a reason you did not choose. If 24 × 26 is a frame you
+already own, print to the mat window. Otherwise print **18 × 24, 22 × 30, 24 × 30,
+or 24 × 36** — standard sheets that frame cheaply and ship upright.
+
 ### Tier 2 — Print-on-demand fulfillment (right for the entry tier and Etsy)
 
 These print *and ship per order*, so you hold **zero inventory** and never pack a
@@ -423,6 +475,11 @@ Also:
 | 16 × 20 | limited /25 | $160–220 | ~$28 | 83% |
 | 18 × 24 | limited /25 | $240–320 | ~$40 | 84% |
 | 22 × 30 | limited /15 | $380–480 | ~$60 | 85% |
+| 24 × 36 | limited /10, hand-coloured | $600–750 | ~$85 | 84% |
+
+These costs assume a mid-price rag (Moab Entrada-class) from a lab like Bay Photo.
+Hahnemühle Photo Rag 308 runs 1.5–2× that at the same size — the full price table is
+in §5. Pick the paper per tier, not per habit; the margin survives either way.
 
 Shipping is *not* margin — charge it. Flat $8–12 for a rigid mailer, $15–25 rolled in
 a tube for 18 × 24 and up. (Site: the `shipping` field on an artwork prints under the

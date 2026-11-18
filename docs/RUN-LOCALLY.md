@@ -4,6 +4,10 @@ This is the "just look at it" guide. No accounts, keys, or internet services are
 needed — with an empty `.env.local` the site reads the catalog straight out of
 `src/content/` and every page works.
 
+> Replacing the example works with your own 12 pieces? Start with
+> **`docs/THIS-WEEK-MVP.md`** — it covers the photos, the image helper, and every catalog
+> field in plain English. Come back here if the site won't start.
+
 ## Option A — double click (easiest)
 
 1. Open `C:\Users\Lenovo\Documents\Nathan\Art\ART SITE` in File Explorer.

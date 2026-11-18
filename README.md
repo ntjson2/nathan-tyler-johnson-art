@@ -47,14 +47,16 @@ before building, not just for the top-level command.)
 | `npm run typecheck` | `tsc --noEmit`. |
 | `npm test` | Vitest: catalog logic + catalog data integrity. |
 | `npm run placeholders` | Regenerates the abstract SVG placeholders in `public/images/placeholder/` from `src/content/artworks.json`. |
+| `npm run web-images -- "<folder>"` | Resizes, compresses, uprights, and renames a folder of photos into `public/images/work/`, then prints the `aspect` value for each. `--dry` previews, `--help` lists the options. |
 | `npm run seed` | Copies the JSON catalog into Firestore (`npm run seed -- --dry` to preview). |
 
 ## Guides
 
 | Document | For |
 | --- | --- |
+| `docs/THIS-WEEK-MVP.md` | **Start here.** Plain-English, seven-day plan for replacing the 13 example works with 12 of your own: why not SVG, how much resolution a website needs, the phone-photo recipe, the image helper, every catalog field explained, and error fixes. |
 | `docs/RUN-LOCALLY.md` | Running the site on your own machine (double-click `start-local.cmd`), what to click through, and fixes for the common errors. |
-| `docs/SALES-AND-MARKETING.md` | Selling the work for the first time: product tiers, pricing, photography, channels, **the honest Etsy answer**, a 90-day plan, policies, and metrics. |
+| `docs/SALES-AND-MARKETING.md` | Selling the work for the first time: product tiers, pricing, photography, channels, **the honest Etsy answer**, a 90-day plan, policies, metrics, and **§12 — profit and revenue tables** (margin and $/hour per product, channel take rates, three year-one scenarios, break-even). |
 | `docs/PRINTS-AND-REPRODUCTION.md` | Turning the small pencil drawings into sellable prints: scanning vs camera capture, resolution math, upscaling limits, paper choice, online labs and print-on-demand, edition sizes, packing, and how to list a print in the catalog. |
 | `docs/ENLARGING-AND-WATERCOLOR.md` | Taking one 3 × 4 study to 24 × 36 and adding watercolour: the geometry and resolution math, three workflows (hand-finished print, hand-enlarged original, hybrid), the ink-vs-water wash test, paper specifications and where to buy, labs to order from, pricing, edition labelling, and the catalog entry. |
 
@@ -190,11 +192,14 @@ src/
                               firebase-admin, firebase-client, auth, format, site
 scripts/
   generate-placeholders.mjs   abstract SVGs for every image slot
+  prepare-web-images.mjs      photo folder -> resized, compressed, kebab-cased JPEGs
   seed-firestore.mjs          JSON catalog -> Firestore
   lib/firebase-admin.mjs      shared Admin SDK bootstrap for scripts
 docs/
+  THIS-WEEK-MVP.md            12 real pieces on the site: plain-English, seven-day plan
   RUN-LOCALLY.md              running the site on your own machine
-  SALES-AND-MARKETING.md      first-time selling playbook (pricing, channels, Etsy, 90-day plan)
+  SALES-AND-MARKETING.md      first-time selling playbook (pricing, channels, Etsy, 90-day plan,
+                              profit and revenue tables in section 12)
   PRINTS-AND-REPRODUCTION.md  scan -> print: capture, labs, paper, editions, packing, framing
   ENLARGING-AND-WATERCOLOR.md 3 x 4 study -> 24 x 36, three workflows, the wash test, paper specs
 start-local.cmd               double-click launcher for the local preview

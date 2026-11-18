@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "placeholders": "node scripts/generate-placeholders.mjs",
+    "web-images": "node scripts/prepare-web-images.mjs",
     "seed": "node scripts/seed-firestore.mjs"
   },
   "dependencies": {

@@ -134,6 +134,10 @@ one-page agreement even for friends. That single page prevents the classic
 nightmare: a $4,000 shelf commissioned by a friend who changes their mind in week
 six, after you have bought the mahogany.
 
+The full arithmetic behind these prices — margin per piece, dollars per hour,
+sell-through, what each channel takes, and three year-one revenue scenarios — is
+in **§12**.
+
 ---
 
 ## 4. Photography is 80% of the sale
@@ -531,7 +535,7 @@ prints, prints need better photos."* Then fix one thing.
 | Q3 | Trade outreach to designers, juried fair application, print line | 2–3 commissions; higher AOV; possible press |
 | Q4 | Holiday season — the biggest art-buying quarter — plus a studio sale | Best month of the year; a gallery conversation becomes realistic |
 
-### Two closing notes, since this is your first time
+### Two notes worth taking in before the money tables
 
 **Nothing here is about talent — you already have the work.** Every failure mode
 in year one is a distribution or presentation failure: dark photos, no audience,
@@ -543,6 +547,197 @@ is the next thing to finish; the audience is what you build for the rest of the
 year.
 
 
+---
+
+## 12. Profit and revenue, in numbers
+
+Prices are in §3. This section is what is left *after* the price — the part most
+first-year art businesses never write down. Every number below is an estimate you
+should replace with your own receipts by month three; the shape is the point, not
+the decimals.
+
+**Assumptions, stated once so the tables can be checked:**
+
+* Payment processing at Stripe's standard 2.9% + $0.30 unless the channel says
+  otherwise. Etsy is roughly 9.5% + $0.45 all-in (transaction, payment, listing).
+* "Net" = price − materials − packaging − outbound shipping − fees. It does
+  **not** include your time, income tax, or self-employment tax (15.3%) — that is
+  handled separately in Table 5.
+* Hours are hands-on hours only: making, finishing, signing, packing. Not
+  photography, not listings, not emails.
+* Prices come from §3: $110 average print, $65 cup, $140 study, $620 (12 × 16)
+  and $1,400 (22 × 30) originals, $4,000 commission. One row is a product proposed
+  here rather than already in the catalog: a 24 × 36 archival print,
+  **hand-coloured** with watercolour and graphite after printing, edition of 10,
+  at $650 — the highest-margin thing you can make out of a scan you already own
+  (pipeline in `docs/PRINTS-AND-REPRODUCTION.md`).
+
+### Table 1 — Unit economics, per piece
+
+| Product | Cost to you | Price | Net to you | Margin | Your hours | **$/hour if it sells** | Realistic yr-1 sell-through | **Effective $/hour** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| On-chain edition (10 × $150) | $5 | $150 | $140 | 94% | 0.5 | **$281** | 30% | **$84** |
+| 11 × 14 open-edition print | $16 | $110 | $91 | 83% | 0.4 | **$227** | 90% | **$204** |
+| Hand-coloured print (ed. 10) | $85 | $650 | $546 | 84% | 3.5 | **$156** | 60% | **$94** |
+| Ceramic cup / small | $14 | $65 | $49 | 75% | 1.0 | **$49** | 70% | **$34** |
+| Commission (mahogany shelf) | $1,150 | $4,000 | $2,734 | 68% | 70 | **$39** | 80% of inquiries | **$31** |
+| Small graphite study 8 × 10 | $10 | $140 | $126 | 90% | 4.5 | **$28** | 40% | **$11** |
+| 12 × 16 original | $45 | $620 | $557 | 90% | 20 | **$28** | 30% | **$8** |
+| 22 × 30 original | $95 | $1,400 | $1,264 | 90% | 60 | **$21** | 20% | **$4** |
+
+Read the last column, not the fifth. It is the same arithmetic divided by what
+actually sells: making ten drawings and selling three pays you for *ten*
+drawings' worth of hours. This single correction is why "I sold a $1,400 drawing"
+can still be a $4/hour month.
+
+Two conclusions that should change how you spend Saturdays:
+
+1. **A lab does the labour on prints.** That is the only reason a $110 object
+   returns $204/hour — the 20 minutes are signing and packing. Anything you can
+   hand to a lab, a kiln, or a printer belongs in the line above the fold.
+2. **Originals are not your income; they are your reputation and your price
+   ladder.** Price them so they sell slowly and upward (§3), and accept that the
+   hours inside them are paid in portfolio, not in wages. If you need money this
+   year, it comes from prints, smalls, and commissions — in that order of effort.
+
+### Table 2 — What each channel takes
+
+Same two objects, sold down each channel, after fees:
+
+| Channel | Fees | Net on a $620 original | Net on a $110 print | What you must supply |
+| --- | --- | --- | --- | --- |
+| Your own site | Stripe 2.9% + $0.30 | **$602** | **$106** | Traffic, trust, packaging |
+| Direct / Instagram DM + invoice | Stripe fee only | **$602** | **$106** | The relationship |
+| In-person market or First Friday | Booth ≈ $150/day, no commission | ~$535 after booth + card fees | ~$95 | Stock, display, your presence |
+| Etsy | ≈ 9.5% + $0.45 | **$561** | **$99** | Listings, photos, shipping speed |
+| Saatchi Art / online gallery | 40% commission | **$372** | — | Nothing but the work and files |
+| Physical gallery | 50% commission | **$310** | — | Nothing, and you lose price control |
+
+The spread between your site ($602) and a gallery ($310) is **$292 on one
+drawing** — roughly the cost of the fees a gallery charges for finding the buyer.
+Both are legitimate; just know which one you are buying. The rule that keeps them
+from fighting each other is the one already in §3: **same retail price
+everywhere**, fees absorbed by you or covered by a channel-specific price, never
+by a discount that leaks.
+
+Etsy's ~$41 haircut on a $620 piece looks small next to the gallery's $292, and
+it is — but Etsy also brings strangers who are already searching, which your site
+does not. Pay for traffic where traffic exists; pay for ownership where you can.
 
 
+
+
+
+### Table 3 — Three year-one scenarios
+
+Eight hours a week, one market per quarter, twelve real pieces on the site.
+Unit counts are what you *sell*, not what you make.
+
+| Line | Pessimistic | Base | Good |
+| --- | --- | --- | --- |
+| 11 × 14 prints | 3 → $330 | 12 → $1,320 | 30 → $3,300 |
+| Cups and smalls | 4 → $260 | 14 → $910 | 30 → $1,950 |
+| Small graphite studies | — | 2 → $280 | 5 → $700 |
+| 12 × 16 originals | 1 → $620 | 2 → $1,240 | 4 → $2,480 |
+| 22 × 30 originals | — | 1 → $1,400 | 2 → $2,800 |
+| Commissions | — | 1 → $4,000 | 3 → $12,000 |
+| Hand-coloured prints | — | 1 → $650 | 3 → $1,950 |
+| On-chain editions | — | — | 5 → $750 |
+| **Gross revenue** | **$1,210** | **$9,800** | **$25,930** |
+| Materials + shipping | −$210 | −$2,150 | −$6,300 |
+| Processing + platform fees | −$40 | −$420 | −$1,250 |
+| **Net before tax** | **$960** | **$7,230** | **$18,380** |
+| Net per week worked | $18 | $139 | $354 |
+
+The pessimistic column is the common outcome and it is **not a failure** — it is
+what the first year looks like while the audience is a rounding error. Note what
+it is made of: three prints and four cups, almost certainly bought by people who
+already know you. The base column is reachable on eight hours a week with the
+§7 plan followed. The good column requires the thing no document can give you: a
+commission pipeline from designers and one genuinely good month.
+
+If you only remember one ratio from this table: **one commission ≈ the entire
+print line.** That is why `/commissions` deserves the best copy on the site.
+
+### Table 4 — Where eight hours a week actually goes
+
+| Activity | Hours/week | What it buys | Revenue it carries in year one |
+| --- | --- | --- | --- |
+| Making new work | 3.0 | Inventory | None yet — it is next year's product |
+| Photographing + listing | 1.0 | A catalog that converts | Multiplier on everything below |
+| Content (2 posts + 1 Reel) | 2.0 | 150–400 subscribers by month 12 | Indirect; compounds from month 6 |
+| Outreach (emails, DMs, markets) | 1.5 | Buyers who exist today | **Most of the year-one total** |
+| Admin, packing, shipping | 0.5 | Reviews and repeat buyers | Protects all of it |
+
+Sixty percent of year-one revenue traces to the 1.5 hours of outreach. The 3 hours
+of making feel like the work and are not — they are next year's work. This is the
+single most common misallocation in a studio that is also a business.
+
+### Table 5 — Your time, priced honestly
+
+You already have a day-job rate. It is the correct yardstick, and using it is not
+cynicism; it is how you avoid waking up in year three with a $17/hour hobby.
+
+| Comparison | Per hour | Over 8 h/week for a year |
+| --- | --- | --- |
+| Contract or overtime software work | $60–$100 | $25,000–$42,000 |
+| Year-one art, base case (416 hours) | **≈ $17** | **$7,230 net** |
+| Prints only | ≈ $204 | — |
+| Hand-coloured prints only | ≈ $94 | — |
+
+So year one pays about a fifth of your engineering rate. Do it anyway, for two
+reasons that survive scrutiny:
+
+1. **You are buying an asset, not wages.** The audience, the catalog, the price
+   history, and the domain are worth more in year three than the cash in year one.
+   A studio with 800 subscribers and a known price ladder sells a $3,000 drawing
+   without a conversation. That asset cannot be bought with an extra contract.
+2. **The high-$/hour lines are already inside the same eight hours.** Prints and
+   hand-finished editions clear your engineering rate. The plan is not "work more
+   hours"; it is "spend the hours you have on the lines above the line."
+
+Decide this in advance and write it down: *year one pays in audience; year three
+pays in money.* Then cap the hours so the studio never competes with the income
+that funds it.
+
+### Fixed costs, and what it takes to cover them
+
+| Fixed cost | Year one | Prints to break even ($91 net each) |
+| --- | --- | --- |
+| Domain | $15 | 0.2 |
+| Hosting (Vercel free tier is enough) | $0 | 0 |
+| Market booths, 4 × $150 | $600 | 6.6 |
+| Camera / lighting kit, once | $250 | 2.7 |
+| Etsy listings and renewals | $10 | 0.1 |
+| **Total** | **≈ $875** | **≈ 10 prints** |
+
+Ten print sales cover the entire fixed cost of the business for a year. Everything
+past that is materials, fees, and your time — which is the real reason to fill the
+entry tier before anything else on the list.
+
+### Two things to do with the money (boring, and they matter)
+
+* **Separate the account now.** One business checking account, every art expense
+  on its own card. On a Schedule C you deduct materials, shipping, booth fees,
+  mileage, the home-studio percentage, software, and the domain — but only what
+  you can prove. Twenty minutes a month beats an afternoon with a shoebox in April.
+* **Art profit is self-employment income**: 15.3% self-employment tax on top of
+  income tax, with quarterly estimates once you are consistently profitable. At
+  the base-case $7,230, set aside roughly 25–30% and you will not be surprised.
+
+### On the missing degree
+
+Nobody who buys a drawing asks where the certificate is. What a buyer asks for is
+evidence: a coherent body of work, a price that makes sense next to comparable
+pieces, photographs that show the surface, and a person who answers email. You
+have the first, this site gives you the second and third, and the fourth is a
+habit.
+
+What the degree would have given you — a cohort, a crit habit, a first gallery
+contact, and permission to call yourself an artist — you replace deliberately:
+one artist friend who will tell you the truth, one juried show application a year,
+and a bio that states what you make instead of apologising for the route you took
+to it. The software background is not a detour here. It is why the storefront
+exists, why a week of image prep is one command, and why you can afford the two
+years of patience this actually takes.
 
